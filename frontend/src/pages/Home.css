@@ -1,0 +1,227 @@
+/* General */
+.home {
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url("https://upload.wikimedia.org/wikipedia/commons/3/3b/Statue_of_Unity_2018.jpg")
+    center/cover fixed no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  text-align: center;
+  max-width: 700px;
+  animation: fadeIn 1.5s ease;
+}
+
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.hero-buttons button {
+  padding: 12px 24px;
+  margin: 8px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #ff8c00;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #e67e00;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* About Section */
+.about {
+  background: #fff5e6;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.about h2 {
+  color: #ff8c00;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+/* Highlights Section */
+.highlights {
+  background: #fafafa;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.highlights h2 {
+  color: #ff8c00;
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+}
+
+.highlight-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.highlight-card {
+  background: #fff;
+  border-radius: 16px;
+  width: 250px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.highlight-card img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+/* Experience Section */
+.experience {
+  background: linear-gradient(120deg, #ffb347, #ff8c00);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.experience-text {
+  max-width: 800px;
+  margin: auto;
+}
+
+.experience-text h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+/* Visitor Info */
+.info {
+  background: #fff5e6;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.info h2 {
+  color: #ff8c00;
+  margin-bottom: 30px;
+}
+
+.info-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.info-item {
+  background: white;
+  border-radius: 10px;
+  width: 250px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.info-item h4 {
+  color: #ff8c00;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: #ddd;
+  text-align: center;
+  padding: 20px 0;
+  position: relative;
+}
+
+.footer .socials {
+  margin-top: 8px;
+}
+
+.footer .socials a {
+  color: #ff8c00;
+  margin: 0 10px;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.footer .socials a:hover {
+  color: #fff;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+  .highlight-grid, .info-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}
